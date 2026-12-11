@@ -1,4 +1,4 @@
-﻿# Hi, I'm Asamullah Esafzai
+﻿# Hi, I'm Asamullah
 
 I'm passionate about **cybersecurity** and **penetration testing**, and I'm currently pursuing a **Bachelor of Science (BS) in Cybersecurity**. I enjoy building practical security tools and learning by creating real projects.
 

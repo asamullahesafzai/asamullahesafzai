@@ -34,6 +34,7 @@ I'm currently pursuing a **BS in Cybersecurity**. I like turning what I learn in
 | [public-footprint-auditor](https://github.com/asamullahesafzai/public-footprint-auditor) | Authorized public-footprint and privacy checklist CLI |
 | [insta-info-tool](https://github.com/asamullahesafzai/insta-info-tool) | Public Instagram profile analyzer for authorized use |
 | [pulsespeed](https://github.com/asamullahesafzai/pulsespeed) | In-browser internet speed, latency and bufferbloat test |
+| [weather-dashboard](https://github.com/asamullahesafzai/weather-dashboard) | [Live demo](https://asamullahesafzai.github.io/weather-dashboard/) — advanced weather dashboard with hourly charts, air quality, UV index and a 7-day forecast |
 | [weather](https://github.com/asamullahesafzai/weather) | Real-time weather app using the Open-Meteo API |
 | [promptly](https://github.com/asamullahesafzai/promptly) | AI prompt builder for coding, writing and art |
 | [Digital-Clock](https://github.com/asamullahesafzai/Digital-Clock) | Responsive digital clock with 12h/24h toggle |
